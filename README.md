@@ -26,3 +26,4 @@ Luego, recarga el agente:
 
 ---
 *Mantenido por Yisus Develop - Vault Factory System.*
+### 📚 Documentación Elite\n- [EWEB Elite Plugin Standard](./DOCS_ELITE_STANDARD.md): Guía de arquitectura y calidad.
