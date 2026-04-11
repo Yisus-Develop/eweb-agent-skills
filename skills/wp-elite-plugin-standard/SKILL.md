@@ -42,3 +42,11 @@ To avoid "Unknown Compatibility" errors in WordPress, the `readme.txt` must be p
 ### 6. Verification and Deployment
 - Ensure no Linter errors exist if `PHPCS` is mentioned (but do not run `phpcbf` automatically unless allowed by the user).
 - Inform the user that the standardization is complete and they can commit/push the release. Provide the `gh release create` command for them or run it if instructed.
+
+### 7. Professionalism & Zero IA Footprint (Mandatory)
+To maintain the agency's authority and ensure production-ready code, you MUST adhere to these documentation standards:
+- **No Emojis:** Strictly prohibit the use of emojis (e.g., 🚀, ✨, 🤖) in PHP comments, `README.md`, `readme.txt`, or commit messages.
+- **Corporate Tone:** Use professional, technical language. Replace informal or "hype" terms like "Elite", "Master", "Ultra", or "Crafted with love" with standard terminology: "Professional", "Core", "Advanced", or "Standardized".
+- **Clean DocBlocks:** Follow standard WordPress PHP documentation (DocBlocks). Avoid conversational filler or comments that suggest AI generation.
+- **No Internal Slang:** Ensure all internal comments are technical and concise, intended for human developers and high-end clients.
+
