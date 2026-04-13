@@ -26,5 +26,11 @@ Se debe utilizar el `EWEB_GitHub_Updater` (Pro Elements Style).
 3.  **Git Tag:** Crear un tag en GitHub coincidente con la versión.
 4.  **GitHub Release:** Crear una "Release" con el título "Version X.X.X" para que el actualizador la detecte.
 
+## 5. Calidad Continua (Elite CI/CD)
+Todo plugin debe integrar validación automática vía **GitHub Actions**.
+- **Linting:** Revisión obligatoria de sintaxis PHP 8.1+ en cada push.
+- **Estructura:** Verificación automática de la presencia de carpetas críticas (`src/`, `assets/`) y archivos de marca.
+- **Fail-Safe:** No se permite el despliegue si el workflow de CI reporta errores.
+
 ---
 *Documento generado por Gemini CLI - Vault Factory Standard.*

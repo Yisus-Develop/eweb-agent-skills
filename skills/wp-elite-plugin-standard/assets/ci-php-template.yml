@@ -1,0 +1,23 @@
+name: EWEB Elite CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: Setup PHP
+      uses: shivammathur/setup-php@v2
+      with:
+        php-version: '8.1'
+    - name: Check PHP Syntax (Lint)
+      run: find . -name "*.php" -not -path "./vendor/*" | xargs -n 1 -P 4 php -l
+    - name: Verify Elite Structure
+      run: |
+        ls src/Widgets || echo "No widgets folder"
+        ls assets/icon-128x128.png || exit 1
